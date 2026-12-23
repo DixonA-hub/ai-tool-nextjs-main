@@ -1,0 +1,28 @@
+ANGELA DIXON
+Software Developer | U.S. Air Force Veteran
+GitHub: https://github.com/DixonA-hub
+
+ABOUT
+I'm a U.S. Air Force veteran transitioning into software development, with a
+background in operations, logistics, and process improvement. I bring
+discipline, problem-solving, and a mission-focused mindset to building clean,
+accessible, and meaningful applications.
+
+CORE SKILLS
+JavaScript, TypeScript, React, HTML5, CSS3, Node.js, Git, GitHub, VS Code,
+progressive web applications, problem solving, and teamwork.
+
+FEATURED PROJECTS
+Pocket Notebook
+A writing and publishing app that lets users create, organize, and share their
+own books and note collections.
+Technologies: React, JavaScript, PWA.
+
+Quiz Generator
+A dynamic quiz builder with instant grading, score tracking, and printable
+quizzes.
+Technologies: React, JavaScript, HTML/CSS.
+
+Learning Hub
+An interactive learning space for science, technology, and creative exploration.
+Technologies: React, Node.js, front end.

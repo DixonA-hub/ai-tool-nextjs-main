@@ -1,37 +1,15 @@
-import BlogSection from "@/components/Blog";
-import CallToAction from "@/components/CallToAction";
-import Clients from "@/components/Home/Clients";
-import Features from "@/components/Home/Features";
-import FeaturesList from "@/components/Home/FeaturesList";
-import Hero from "@/components/Home/Hero";
-import Reviews from "@/components/Home/Reviews";
-import Newsletter from "@/components/Newsletter";
-import Pricing from "@/components/Pricing";
-import Support from "@/components/Support";
+import Phosphor from "@/components/Home/Phosphor";
 import { Metadata } from "next";
-import { integrations } from "../../../integrations.config";
 
 export const metadata: Metadata = {
-  title: "AI Tool - Next.js Template for AI Tools",
-  description: "This is Home for AI Tool",
-  // other metadata
+  title: "Angela Dixon | Software Developer",
+  description:
+    "Angela Dixon is a software developer and U.S. Air Force veteran building practical, user-focused solutions that solve real-world problems.",
+  icons: {
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23101010'/%3E%3Cpath d='M3 4h5l2 2v4l-2 2H3V4zm2 2v4h2l1-1V7L7 6H5z' fill='%23ff8a3d'/%3E%3C/svg%3E",
+  },
 };
 
 export default function Home() {
-  return (
-    <>
-      <Hero />
-      <Features />
-      <FeaturesList />
-      <Pricing />
-      <section className="relative z-20 overflow-hidden pb-20 pt-22.5 lg:pt-27.5 xl:pt-32.5 2xl:pt-45">
-        <Reviews />
-      </section>
-      <Clients />
-      <Support />
-      {integrations.isSanityEnabled && <BlogSection />}
-      <CallToAction />
-      <Newsletter />
-    </>
-  );
+  return <Phosphor />;
 }

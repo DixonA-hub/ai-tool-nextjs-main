@@ -39,6 +39,33 @@ Note: You can find all the model from here: <https://platform.openai.com/docs/mo
 
 You must follow the documentation setp by step in this order to do a successful installation and configuration.
 
+### Angela Dixon portfolio
+
+The main page is Angela Dixon's developer portfolio. Its markup, animations and
+styles live in `src/components/Home/Phosphor.tsx`; the other application routes
+retain their existing layout. The videos, poster sheet, font and 3D model are
+loaded from external URLs, so an internet connection is required to see the
+complete experience. Set `NEXT_PUBLIC_PORTFOLIO_LINKEDIN` to a direct profile URL
+and `NEXT_PUBLIC_PORTFOLIO_EMAIL` to enable a direct email link; otherwise the
+page links to a LinkedIn search and to GitHub. The downloadable resume is
+`public/angela-dixon-resume.txt`. The CRT zoom starts only when the visitor
+clicks the monitor; Skip Intro bypasses it.
+
+### Authentication configuration
+
+In development, a blank `NEXTAUTH_URL` defaults to `http://localhost:3000`.
+If you use another port, set `NEXTAUTH_URL=http://localhost:YOUR_PORT` and
+restart Next.js. Set `NEXTAUTH_URL` to your public HTTPS origin in production
+unless your host supplies `VERCEL_URL`. `NEXTAUTH_URL_INTERNAL` is optional;
+when set, it must be a valid URL.
+
+Set `NEXTAUTH_SECRET` to a private, persistent value in production. You can
+generate one with `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`.
+The existing `SECRET` variable is still supported as a fallback. In development,
+if neither is set, a temporary secret is generated automatically; sessions may
+not survive a server restart. Set `DATABASE_URL` to your PostgreSQL connection
+string for account creation and credential sign-in.
+
 ### [AI Tool Installation and Config Docs](https://nextjstemplates.com/docs/templates#ai-tool)
 
 ---

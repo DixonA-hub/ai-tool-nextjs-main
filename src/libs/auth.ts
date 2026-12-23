@@ -6,13 +6,23 @@ import CredentialsProvider from "next-auth/providers/credentials";
 import GitHubProvider from "next-auth/providers/github";
 import GoogleProvider from "next-auth/providers/google";
 import EmailProvider from "next-auth/providers/email";
+import { randomBytes } from "node:crypto";
+
+const globalForAuth = globalThis as typeof globalThis & { devAuthSecret?: string };
+
+function getAuthSecret() {
+  const configured = process.env.NEXTAUTH_SECRET?.trim() || process.env.SECRET?.trim();
+  if (configured) return configured;
+  if (process.env.NODE_ENV === "production") return undefined;
+  return (globalForAuth.devAuthSecret ??= randomBytes(32).toString("hex"));
+}
 
 export const authOptions: NextAuthOptions = {
   pages: {
     signIn: "/auth/signin",
   },
   adapter: PrismaAdapter(prisma),
-  secret: process.env.SECRET,
+  secret: getAuthSecret(),
   session: {
     strategy: "jwt",
   },
